@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #050a12;
+  font-family: "Courier New", Courier, monospace;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+#glCanvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+#hudCanvas {
+  pointer-events: none;
+  image-rendering: pixelated;
+}
